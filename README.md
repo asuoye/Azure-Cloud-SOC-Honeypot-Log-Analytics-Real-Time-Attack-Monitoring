@@ -74,7 +74,7 @@ Furthermore, the project will include the design of an **interactive attack map*
 
 <h2>Documentation Link:</h2>
 
-(https://brief-foam-edd.notion.site/Simulating-a-Brute-Force-attack-and-investigating-with-Microsoft-Sentinel-1e38ff75bed38019beb4f29b9bf0dbf5?source=copy_link)
+(https://brief-foam-edd.notion.site/Build-a-Cyber-Home-Lab-from-Scratch-and-Hunt-Hackers-with-Microsoft-Sentinel-2025-Guide-1e58ff75bed380c69ac5f1b1a4638657?source=copy_link)
 
 
 <!--
