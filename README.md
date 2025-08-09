@@ -1,0 +1,1 @@
+# Azure-Cloud-SOC-Honeypot-Log-Analytics-Real-Time-Attack-Monitoring
